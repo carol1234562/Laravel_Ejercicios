@@ -25,7 +25,12 @@ Route::middleware('year')->group(function() {
         Route::get('oldFilms/{year?}',[FilmController::class, "listOldFilms"])->name('oldFilms');
         Route::get('newFilms/{year?}',[FilmController::class, "listNewFilms"])->name('newFilms');
         Route::get('films/{year?}/{genre?}',[FilmController::class, "listFilms"])->name('listFilms');
-    });
+        Route::get('listFilmsByYear/{year?}', [FilmController::class, "listFilmsByYear"])-> name('yearFilms');
+        Route::get('listFilmsByGenre/{genre?}', [FilmController::class, "listFilmsByGenre"])-> name('GenreFilms');
+        Route::get('countFilms', [FilmController::class, 'countFilms'])->name('countFilms');
+        Route::get('sortFilms', [FilmController::class, 'sortFilms'])->name('sortFilms');
+
+        });
 });
 
 

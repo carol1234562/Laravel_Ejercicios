@@ -1,7 +1,7 @@
 <h1>{{$title}}</h1>
 
 @if(empty($films))
-    <FONT COLOR="red">No se ha encontrado ninguna película</FONT>
+    <FONT COLOR="red">No hay ninguna pelicula</FONT>
 @else
     <div align="center">
     <table border="1">
@@ -19,6 +19,8 @@
                 <td>{{$film['name']}}</td>
                 <td>{{$film['year']}}</td>
                 <td>{{$film['genre']}}</td>
+                <td>{{$film['duration']}}</td>
+                <td>{{$film['country']}}</td>
                 <td><img src={{$film['img_url']}} style="width: 100px; heigth: 120px;" /></td>
             </tr>
         @endforeach
