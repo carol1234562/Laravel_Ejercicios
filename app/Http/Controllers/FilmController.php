@@ -3,6 +3,8 @@
 namespace App\Http\Controllers;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
+use Illuminate\Http\Request;
+
 
 class FilmController extends Controller
 {
@@ -162,4 +164,44 @@ class FilmController extends Controller
 
         return view("films.count", ["films" => $total, "title" => $title]);
     }
-}
+
+
+    public function isFilm($name): bool{
+    $films = FilmController::readFilms();
+
+        foreach ($films as $film) {
+            if (isset($film['name']) && strtolower(trim($film['name'])) === strtolower(trim($name))) {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+    public function createFilm(Request $request)
+    {
+        $name = $request->input('name');
+
+        if ($this->isFilm($name)) {
+            return redirect('/')->with('error', 'Error: La película "' . $name . '" ya existe.');
+        }
+
+        $films = FilmController::readFilms();
+
+        $newFilm = [
+            'name'     => $name,
+            'year'     => (int) $request->input('year'),
+            'genre'    => $request->input('genre'),
+            'country'  => $request->input('country'),
+            'duration' => (int) $request->input('duration'),
+            'img_url'  => $request->input('img_url'),
+        ];
+
+        $films[] = $newFilm;
+
+        Storage::put('/public/films.json', json_encode($films, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE));
+
+        return $this->listFilms();
+    }
+    
+    }

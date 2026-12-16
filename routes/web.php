@@ -18,6 +18,13 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', function () {
     return view('welcome');
 });
+//creamos un nuevo bloque ya que ahora mismo el que tenemos nos lista las peliculas y 
+//ahora queremos añadir. 
+Route ::middleware('url') -> group(function(){
+    route::group(['prefix' => 'filmin'], function(){
+        route::post('film', [FilmController::class, "createFilm"])->name('film');
+    });
+});
 
 Route::middleware('year')->group(function() {
     Route::group(['prefix'=>'filmout'], function(){

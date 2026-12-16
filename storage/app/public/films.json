@@ -5,8 +5,7 @@
         "genre": "Drama",
         "duration": "1h 42m",
         "country": "Andorra",
-        "img_url": "https://es.web.img2.acsta.net/medias/nmedia/18/79/45/34/20253823.jpg"
-
+        "img_url": "https:\/\/es.web.img2.acsta.net\/medias\/nmedia\/18\/79\/45\/34\/20253823.jpg"
     },
     {
         "name": "El Club de los Cinco",
@@ -14,8 +13,7 @@
         "genre": "Comedia",
         "duration": "1h 37m",
         "country": "Venezuela",
-        "img_url": "https://pics.filmaffinity.com/El_club_de_los_cinco-192309838-large.jpg"
-
+        "img_url": "https:\/\/pics.filmaffinity.com\/El_club_de_los_cinco-192309838-large.jpg"
     },
     {
         "name": "Forrest Gump",
@@ -23,17 +21,15 @@
         "genre": "Drama",
         "duration": "2h 22m",
         "country": "Estados Unidos",
-        "img_url": "https://pics.filmaffinity.com/Forrest_Gump-212765827-large.jpg"
-
+        "img_url": "https:\/\/pics.filmaffinity.com\/Forrest_Gump-212765827-large.jpg"
     },
     {
         "name": "Arrival",
         "year": 2016,
         "genre": "Ciencia Ficción",
-         "duration": "1h 56m",
+        "duration": "1h 56m",
         "country": "Francia",
-        "img_url": "https://pics.filmaffinity.com/La_llegada-686966912-large.jpg"
-
+        "img_url": "https:\/\/pics.filmaffinity.com\/La_llegada-686966912-large.jpg"
     },
     {
         "name": "As Bestas",
@@ -41,7 +37,14 @@
         "genre": "Drama",
         "duration": "2h 17m",
         "country": "España",
-        "img_url": "https://pics.filmaffinity.com/As_bestas-275688233-large.jpg"
-
+        "img_url": "https:\/\/pics.filmaffinity.com\/As_bestas-275688233-large.jpg"
+    },
+    {
+        "name": "el niño pijama de rayas",
+        "year": 2008,
+        "genre": "Drama",
+        "country": "Reino Unido",
+        "duration": 94,
+        "img_url": "https:\/\/encrypted-tbn0.gstatic.com\/images?q=tbn:ANd9GcSI9a2qoEIKDeE2GpnkxlYsRTTPpFEagHxj9emmOz6fFQ&s=10"
     }
 ]
